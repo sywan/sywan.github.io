@@ -16,3 +16,5 @@ main{width:100%;padding:32px clamp(18px,3vw,72px) 75px;min-width:0}.section-head
 .language-switch[aria-checked="false"] [data-lang-option="zh"],.language-switch[aria-checked="true"] [data-lang-option="en"]{color:white}
 .language-switch:hover{border-color:#2b6b88}
 @media(prefers-reduced-motion:reduce){.language-switch__thumb,.language-switch__option{transition:none}}
+
+.pdf-resources.is-empty{background:#eef2f5;border-color:#d4dee5;color:#637483}.pdf-resources.is-empty p{color:#72818e}.pdf-pending{display:inline-flex;align-items:center;min-height:42px;border:1px dashed #becbd4;border-radius:9px;background:#e4e9ed;padding:8px 13px;color:#71818d;font-size:14px;font-weight:700;cursor:default}
