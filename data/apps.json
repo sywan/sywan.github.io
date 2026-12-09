@@ -40,6 +40,16 @@
       "extensionUrl": "https://chromewebstore.google.com/detail/dbeefcopgljaolbjnpfeplblhmnobhdc",
       "noteZh": "名單儲存在各瀏覽器本機，不會自動跨裝置或版本同步。",
       "noteEn": "Rosters stay in each browser and do not automatically sync across devices."
+    },
+    {
+      "name": "Stock Yao Scout · 妖股雷達",
+      "summaryZh": "以短線價量訊號研究台股異動；可試用訊號掃描、ETF 研究、看盤工作台與自選股。公開網頁使用合成資料。",
+      "summaryEn": "Explore Taiwan stock movements with price-volume signals, ETF research, charts, and watchlists. The public web demo uses fictional data.",
+      "webUrl": "https://sywan.github.io/StockYao/",
+      "qrSrc": "/assets/stock-yao-scout-qr.png",
+      "extensionUrl": "",
+      "noteZh": "網頁版是合成資料 DEMO，並非即時行情。完整本機版可從 App 的「設定」下載，於電腦以 Docker 執行。",
+      "noteEn": "The web demo uses fictional data, not live quotes. Download the full local Docker app from Settings to run it on a computer."
     }
   ]
 }
