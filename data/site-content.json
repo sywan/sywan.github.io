@@ -517,6 +517,23 @@
     {
       "type": "Preprint",
       "citation": {
+        "year": 2026,
+        "authors": "1.\tYu-Chen Chen, Jou-Yu Hou, and Shu-Yen Wan",
+        "title": "Wavelet Sub-band Representation and Gating for Sinonasal CT Segmentation: A Controlled Evaluation",
+        "journal": "MedRxiv",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "month": "December",
+        "doi": "10.64898/2026.12.17.26370722",
+        "sponsor": "National Science and Technology Council",
+        "grant": "NSTC-114-2813-C-182-053-E",
+        "note": ""
+      }
+    },
+    {
+      "type": "Preprint",
+      "citation": {
         "authors": "Yu-Chen Chen and Shu-Yen Wan",
         "title": "WaveGate-nnU-Net: Frequency-Domain Inclusion Preserves Segmentation Accuracy under Reduced Training Data in Nasal and Paranasal Sinus CT",
         "journal": "medRxiv",
