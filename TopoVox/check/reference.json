@@ -1,0 +1,753 @@
+{
+ "core": "1.2.0",
+ "date": "2026-12-24",
+ "checks": [
+  {
+   "tool": "filter.gaussian",
+   "case": "ct, sigma 0.7 voxel",
+   "against": "SciPy 1.18.1",
+   "difference": 0.499997,
+   "limit": 0.500001,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.gaussian",
+   "case": "ct, sigma 2.0 voxel",
+   "against": "SciPy 1.18.1",
+   "difference": 0.499998,
+   "limit": 0.500001,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.gaussian",
+   "case": "ct, sigma 0.8 mm",
+   "against": "SciPy 1.18.1",
+   "difference": 0.499995,
+   "limit": 0.500001,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.median",
+   "case": "ct, (3, 3, 3)",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.median",
+   "case": "ct, (5, 3, 1)",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.sobel",
+   "case": "ct",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-06,
+   "unit": "relative",
+   "ok": true
+  },
+  {
+   "tool": "filter.gaussian",
+   "case": "extreme, sigma 0.7 voxel",
+   "against": "SciPy 1.18.1",
+   "difference": 0.499992,
+   "limit": 0.500001,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.gaussian",
+   "case": "extreme, sigma 2.0 voxel",
+   "against": "SciPy 1.18.1",
+   "difference": 0.499971,
+   "limit": 0.500001,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.gaussian",
+   "case": "extreme, sigma 0.8 mm",
+   "against": "SciPy 1.18.1",
+   "difference": 0.499986,
+   "limit": 0.500001,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.median",
+   "case": "extreme, (3, 3, 3)",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.median",
+   "case": "extreme, (5, 3, 1)",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.sobel",
+   "case": "extreme",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-06,
+   "unit": "relative",
+   "ok": true
+  },
+  {
+   "tool": "filter.bilateral",
+   "case": "2D, slice 1",
+   "against": "OpenCV 5.1.0",
+   "difference": 0.5,
+   "limit": 0.55,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.bilateral",
+   "case": "2D, slice 21",
+   "against": "OpenCV 5.1.0",
+   "difference": 0.5,
+   "limit": 0.55,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.bilateral",
+   "case": "3D, 99%",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.49516,
+   "limit": 3,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.threshold",
+   "case": "ct",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.components",
+   "case": "6",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "region",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.components",
+   "case": "26",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "region",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.fill_cavities",
+   "case": "6",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "measure.compare",
+   "case": "Dice",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.compare",
+   "case": "Jaccard",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.compare",
+   "case": "volume %",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "measure.compare",
+   "case": "HD95",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.compare",
+   "case": "mean distance",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.quality",
+   "case": "pieces",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "region",
+   "ok": true
+  },
+  {
+   "tool": "measure.quality",
+   "case": "cavities",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "geometry.surface",
+   "case": "volume",
+   "against": "4/3 π r³",
+   "difference": 0.269566,
+   "limit": 1,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "intensity",
+   "case": "Otsu",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0.1,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "intensity",
+   "case": "noise (25)",
+   "against": "",
+   "difference": 0.624422,
+   "limit": 2.5,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.tv",
+   "case": "weight 40",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.500019,
+   "limit": 0.55,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.diffusion",
+   "case": "exponential",
+   "against": "MedPy 0.5.2",
+   "difference": 0.500061,
+   "limit": 0.55,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.diffusion",
+   "case": "quadratic",
+   "against": "MedPy 0.5.2",
+   "difference": 0.5,
+   "limit": 0.55,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.nlm",
+   "case": "definition",
+   "against": "SciPy 1.18.1",
+   "difference": 0.499981,
+   "limit": 0.55,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.nlm",
+   "case": "2D, h 10",
+   "against": "OpenCV 5.1.0",
+   "difference": 1.0,
+   "limit": 1,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.vesselness",
+   "case": "contrast 0",
+   "against": "SciPy 1.18.1",
+   "difference": 2.318777,
+   "limit": 5,
+   "unit": "‰",
+   "ok": true
+  },
+  {
+   "tool": "filter.vesselness",
+   "case": "contrast 200, dark",
+   "against": "SciPy 1.18.1",
+   "difference": 1.486292,
+   "limit": 5,
+   "unit": "‰",
+   "ok": true
+  },
+  {
+   "tool": "filter.clahe",
+   "case": "4×4, clip 2.0",
+   "against": "OpenCV 5.1.0",
+   "difference": 1.0,
+   "limit": 1,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.clahe",
+   "case": "5×5, clip 3.0",
+   "against": "OpenCV 5.1.0",
+   "difference": 1.0,
+   "limit": 1,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.morphology",
+   "case": "erode",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.morphology",
+   "case": "dilate",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.morphology",
+   "case": "open",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.morphology",
+   "case": "close",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.morphology",
+   "case": "white_tophat",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.morphology",
+   "case": "black_tophat",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.resample",
+   "case": "linear",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.4992,
+   "limit": 0.51,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "filter.resample",
+   "case": "cubic reproduces a quadratic",
+   "against": "x²",
+   "difference": 0.5,
+   "limit": 0.51,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.match_grid",
+   "case": "rotated 20°",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.0,
+   "limit": 0.05,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "filter.normalize",
+   "case": "z-score",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-05,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "filter.normalize",
+   "case": "window",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.0,
+   "limit": 1e-06,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.auto_threshold",
+   "case": "Otsu",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 1,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.auto_threshold",
+   "case": "Li",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.auto_threshold",
+   "case": "Otsu, 3 classes",
+   "against": "scikit-image 0.26.0",
+   "difference": 2.0,
+   "limit": 5.82421875,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.auto_threshold",
+   "case": "triangle",
+   "against": "scikit-image 0.26.0",
+   "difference": 2.0,
+   "limit": 5.82421875,
+   "unit": "level",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.local_threshold",
+   "case": "Niblack",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.morphology",
+   "case": "dilate",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.morphology",
+   "case": "erode",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.morphology",
+   "case": "close",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "segmentation.morphology",
+   "case": "open",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "voxel",
+   "ok": true
+  },
+  {
+   "tool": "measure.distance_map",
+   "case": "inside",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-05,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.distance_map",
+   "case": "outside",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-05,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.thickness",
+   "case": "definition",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-05,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.shape",
+   "case": "volume",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "mL",
+   "ok": true
+  },
+  {
+   "tool": "measure.shape",
+   "case": "axes",
+   "against": "NumPy",
+   "difference": 0.0,
+   "limit": 1e-06,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.shape",
+   "case": "center",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 1e-06,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.shape",
+   "case": "max diameter",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 0.1,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "measure.shape",
+   "case": "ellipsoid surface, 1.0 mm in plane",
+   "against": "SciPy 1.18.1",
+   "difference": 0.136467,
+   "limit": 3,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "measure.shape",
+   "case": "ellipsoid surface, 0.5 mm in plane",
+   "against": "SciPy 1.18.1",
+   "difference": 2.17939,
+   "limit": 3,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "measure.topology",
+   "case": "Euler",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 0,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.intensity",
+   "case": "moments",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.intensity",
+   "case": "entropy",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "bit",
+   "ok": true
+  },
+  {
+   "tool": "measure.image_quality",
+   "case": "PSNR",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "dB",
+   "ok": true
+  },
+  {
+   "tool": "measure.image_quality",
+   "case": "SSIM",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 1e-07,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.image_quality",
+   "case": "correlation",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.agreement",
+   "case": "MCC",
+   "against": "SciPy 1.18.1",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.agreement",
+   "case": "Hausdorff",
+   "against": "SimpleITK 2.6.0",
+   "difference": 0.0,
+   "limit": 1e-05,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.agreement",
+   "case": "clDice",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.015089,
+   "limit": 0.05,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.sections",
+   "case": "area",
+   "against": "scikit-image 0.26.0",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "mm²",
+   "ok": true
+  },
+  {
+   "tool": "measure.fractal",
+   "case": "cube",
+   "against": "3",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.fractal",
+   "case": "plane",
+   "against": "2",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.fractal",
+   "case": "Sierpinski triangle",
+   "against": "log 3 / log 2",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "tool": "measure.trabecular",
+   "case": "plates, BV/TV",
+   "against": "1/3",
+   "difference": 0.0,
+   "limit": 1e-09,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "tool": "measure.trabecular",
+   "case": "plates, thickness",
+   "against": "0.2 mm",
+   "difference": 0.0,
+   "limit": 0.05,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "tool": "measure.trabecular",
+   "case": "plates, separation",
+   "against": "0.4 mm",
+   "difference": 0.0,
+   "limit": 0.05,
+   "unit": "mm",
+   "ok": true
+  }
+ ]
+}

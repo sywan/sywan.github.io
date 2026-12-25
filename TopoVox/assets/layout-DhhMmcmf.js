@@ -1,0 +1,1 @@
+export{s as openTable}from"./App-Cy_zICRA.js";
