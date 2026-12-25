@@ -59,7 +59,11 @@
       "qrSrc": "/assets/topovox-qr.png",
       "extensionUrl": "",
       "noteZh": "跨平台網頁展示版可匯入影像、試跑範例流程並在瀏覽器中分析；資料留在此瀏覽器。網頁版不提供匯出、影像或結果下載，也不含 AI 模型與外掛。供研究與教學使用，非臨床診斷。",
-      "noteEn": "This cross-platform web demo lets you import images, try the example workflow, and analyze them in your browser; data stays in that browser. Export, image and result downloads, AI models, and plugins are not included. For research and teaching, not clinical diagnosis."
+      "noteEn": "This cross-platform web demo lets you import images, try the example workflow, and analyze them in your browser; data stays in that browser. Export, image and result downloads, AI models, and plugins are not included. For research and teaching, not clinical diagnosis.",
+      "videoUrlZh": "/assets/topovox-intro/topovox-intro-zh-TW-720p.mp4",
+      "videoUrlEn": "/assets/topovox-intro/topovox-intro-en-720p.mp4",
+      "videoPosterZh": "/assets/topovox-intro/topovox-intro-zh-TW-poster.jpg",
+      "videoPosterEn": "/assets/topovox-intro/topovox-intro-en-poster.jpg"
     }
   ]
 }
