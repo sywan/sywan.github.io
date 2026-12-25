@@ -52,7 +52,7 @@
       "noteEn": "The web demo uses fictional data, not live quotes. Download the full local Docker app from Settings to run it on a computer."
     },
     {
-      "name": "TopoVox",
+      "name": "TopoVox · 拓影",
       "summaryZh": "傳統研究，新面貌：以早年發表於學術期刊的研究方法與工作流程，呈現 3D 醫學影像分割、骨架與拓撲分析；後續研究亦延伸至深度學習與人工智慧模組。",
       "summaryEn": "Traditional research with a new look: drawing on methods and workflows published in academic journals, TopoVox presents 3D medical image segmentation, skeletonization, and topology analysis. Subsequent research also extends to deep learning and AI modules.",
       "webUrl": "https://sywan.github.io/TopoVox/",
